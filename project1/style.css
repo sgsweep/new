@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(17, 5, 22);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.div_card {
+    max-width: 400px;
+    max-height: 500px;
+    width: 100%;
+    background: rgb(7, 7, 44);
+    padding-top: 30px;
+    padding-bottom: 150px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 48px 16px 48px 16px;
+    box-shadow: 0 0 10px rgb(42, 119, 93), 0 0 40px rgb(3, 20, 173),
+        0 0 50px purple;
+    border: 1px solid rgb(21, 92, 88);
+    text-align: center;
+    transition: transform 0.5s ease, box-shadow 1s ease;
+}
+
+.div_card:hover {
+    transform: translateY(-8px) scale(1.3);
+    box-shadow: 0 0 10px rgb(61, 173, 136), 0 0 40px rgb(19, 41, 236), 0 0 50px rgb(206, 6, 206);
+}
+
+.div-card-ikon {
+    font-size: 55px;
+    line-height: 1;
+    margin-bottom: 20px;
+    text-shadow:
+        0 0 60px rgb(19, 190, 233);
+}
+
+.h1-nazvanie-igri {
+    font-size: 35px;
+    margin-bottom: 10px;
+    max-width: 700px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: bisque;
+    text-shadow:
+        0 0 12px rgb(49, 49, 255),
+        0 0 30px rgb(77, 8, 77),
+        0 0 60px rgb(235, 182, 235);
+    margin-bottom: 10px;
+}
+
+.p {
+    margin-bottom: 10px;
+    color: rgb(191, 53, 255);
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px rgb(0, 238, 255);
+}
+
+.stat {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: aqua;
+    font-weight: 500;
+    font-size: 16px;
+    background: rgb(94, 91, 91);
+    padding: 10px 0;
+    border-top: 1px solid rgb(194, 255, 252);
+    border-bottom: 1px solid rgb(174, 238, 229);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    letter-spacing: 0.3px;
+}
+
+.div-tegs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+
+}
+
+.ekshin {
+    display: inline-block;
+    background-color: rgb(42, 31, 73);
+    padding: 6px 18px;
+    border-radius: 40px;
+    font-size: 13px;
+    font-weight: 400;
+    border: 1px solid rgb(216, 119, 119);
+    box-shadow: 0 0 12px red;
+    text-shadow: 0 0 8px goldenrod;
+    color: rgb(82, 135, 250);
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(145deg, rgb(126, 225, 255), rgb(13, 15, 179));
+    color: aqua;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 14px 18px;
+    border-radius: 60px;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: 1px solid red;
+    width: 100%;
+    margin-bottom: 30px;
+    margin-top: 15px;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 30px rgb(63, 95, 236);
+}
+.btn:hover{
+    background-color: blueviolet;
+    transform: scale(1.3);
+}
+.footer{
+    border-top: 1px solid rgb(71, 53, 71);
+    margin-bottom: 15px;
+    padding: 10px;
+
+}
+.footer span{
+    margin-top: 30px;
+    border: 1px solid rgb(0, 119, 255);
+    border-radius: 50px;
+    font-size: 16px;
+    background: rgb(35, 22, 155);
+    padding: 3px;
+    color: aqua;
+}
